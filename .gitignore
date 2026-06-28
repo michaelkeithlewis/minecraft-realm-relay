@@ -1,0 +1,32 @@
+# --- secrets / credentials (NEVER commit) ---
+auth-cache/
+auth-cache-nether/
+.discord-env
+*.env
+.env
+config.json
+config-*.json
+alerts.json
+
+# --- runtime / generated state (per-realm, not source) ---
+terrain*.bin.gz
+terrain*.col.gz
+markers.json
+seed.json
+stats.json
+maprun.json
+briefing.json
+night-hold.json
+/predicted-nether.png
+/base_map_preview.png
+
+# --- logs ---
+*.log
+
+# --- deps ---
+node_modules/
+
+# --- editor / OS ---
+.DS_Store
+.agents/
+skills-lock.json

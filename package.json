@@ -1,0 +1,35 @@
+{
+  "name": "minecraft-realm-relay",
+  "version": "1.0.0",
+  "description": "Live web map of a Minecraft Bedrock Realm, driven by a headless NetherNet bot",
+  "main": "relay-realm.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "minecraft",
+    "bedrock",
+    "realm",
+    "nethernet",
+    "bedrockx",
+    "map",
+    "bot"
+  ],
+  "author": "Michael Keith Lewis",
+  "license": "MIT",
+  "dependencies": {
+    "@discordjs/opus": "^0.10.0",
+    "@discordjs/voice": "^0.19.2",
+    "bedrock-protocol": "^3.57.0",
+    "bedrockx": "github:thejfkvis/BedrockX",
+    "discord.js": "^14.26.4",
+    "libsodium-wrappers": "^0.8.4",
+    "nethernet": "^0.1.0",
+    "prismarine-auth": "^3.1.1",
+    "ws": "^8.21.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/michaelkeithlewis/minecraft-realm-relay"
+  }
+}

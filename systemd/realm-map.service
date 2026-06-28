@@ -1,0 +1,16 @@
+[Unit]
+Description=Minecraft Realm live map server
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=YOUR_USER
+WorkingDirectory=/path/to/minecraft-realm-relay
+Environment=HOME=/home/YOUR_USER
+ExecStart=/usr/bin/node /path/to/minecraft-realm-relay/map-server.js
+Restart=always
+RestartSec=2
+
+[Install]
+WantedBy=multi-user.target
